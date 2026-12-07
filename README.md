@@ -1,7 +1,8 @@
 <h1 align="center">Olá, eu sou o Lucas 👋</h1>
 
 <p align="center">
-  Desenvolvedor autodidata de Parintins, Amazonas 🇧🇷<br>
+  Formado em Análise e Desenvolvimento de Sistemas (ADS)<br>
+  Parintins, Amazonas 🇧🇷<br>
   Gosto de transformar ideias de jogos e música em apps Android
 </p>
 
